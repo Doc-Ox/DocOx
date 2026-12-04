@@ -2,8 +2,7 @@
 
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/dbb5befb-e727-4577-85ef-d63d006cc2e9" alt="DocOx logo" width="250" />
-
+<img src="https://github.com/user-attachments/assets/dbb5befb-e727-4577-85ef-d63d006cc2e9" alt="DocOx logo" width="400" />
 # DocOx
 
 **English** · [Bahasa Indonesia](README.id.md)
