@@ -99,6 +99,14 @@ Dirilis di bawah [Lisensi MIT](LICENSE). Bebas digunakan, disalin, diubah, dan d
 
 DocOx dibuat untuk melindungi privasi, misalnya menghapus nama penulis lama sebelum membagikan file ke publik, atau membersihkan data tersembunyi dari template. DocOx tidak dibuat untuk menyembunyikan asal dokumen ketika hal itu penting. Ikuti aturan sekolah, tempat kerja, penerbit, atau klien kamu. Jika institusi kamu mewajibkan pengungkapan penggunaan AI, DocOx tidak mengubah kewajiban itu. DocOx tidak menulis ulang atau menyamarkan isi tulisan kamu.
 
+## ⬇️ Unduh DocOx
+
+| Versi | File | Link |
+|---|---|---|
+| v0.4.0-beta.3 | DocOx.exe | [**Unduh DocOx.exe**](https://github.com/Doc-Ox/DocOx/releases/download/v0.4.0-beta.3/DocOx.exe) |
+
+Semua versi tersedia di halaman [**Releases**](https://github.com/Doc-Ox/DocOx/releases).
+
 ---
 
 <div align="center">
