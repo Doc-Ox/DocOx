@@ -4,6 +4,18 @@ All notable changes to DocOx are listed here. The newest version is at the top.
 
 ---
 
+## v0.4.0-beta.4+build.20261204
+
+### Added
+- English and Bahasa Indonesia languages. Click the flag at the bottom right of any screen to switch:
+  - 🇬🇧 English
+  - 🇮🇩 Bahasa Indonesia
+- All menus, buttons, messages, previews, and the About page are translated.
+
+### Changed
+- Preview options and switches stay in the same state when the language changes.
+- The title list on the welcome screen keeps your choice when you switch languages.
+
 ## v0.4.0-beta.3+build.20261204
 
 ### Added
