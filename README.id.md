@@ -103,6 +103,7 @@ DocOx dibuat untuk melindungi privasi, misalnya menghapus nama penulis lama sebe
 
 | Versi | File | Link |
 |---|---|---|
+| v0.4.0-beta.4 | DocOx.exe | [**Unduh DocOx.exe**](https://github.com/Doc-Ox/DocOx/releases/download/v0.4.0-beta.4/DocOx.exe) |
 | v0.4.0-beta.3 | DocOx.exe | [**Unduh DocOx.exe**](https://github.com/Doc-Ox/DocOx/releases/download/v0.4.0-beta.3/DocOx.exe) |
 
 Semua versi tersedia di halaman [**Releases**](https://github.com/Doc-Ox/DocOx/releases).
