@@ -1,0 +1,7 @@
+Hello​ world, this line has a zero-width space between Hello and world.
+This​ sentence​ has​ several​ hidden​ spaces.
+Doc‌Ox tests a zero-width non-joiner inside the word DocOx.
+Doc‍Ox tests a zero-width joiner inside the word DocOx.
+This line⁠ has a word joiner after the word line.
+﻿This line starts with a byte order mark.
+Clean text should show no changes in the preview after DocOx saves it. @❤️
