@@ -105,6 +105,7 @@ DocOx is made to protect privacy, such as removing an old author name before sha
 
 | Version | File | Link |
 |---|---|---|
+| v0.4.0-beta.4 | DocOx.exe | [**Download DocOx.exe**](https://github.com/Doc-Ox/DocOx/releases/download/v0.4.0-beta.4/DocOx.exe) |
 | v0.4.0-beta.3 | DocOx.exe | [**Download DocOx.exe**](https://github.com/Doc-Ox/DocOx/releases/download/v0.4.0-beta.3/DocOx.exe) |
 
 All versions are available on the [**Releases**](https://github.com/Doc-Ox/DocOx/releases) page.
