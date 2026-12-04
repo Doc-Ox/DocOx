@@ -4,7 +4,8 @@
 
 DocOx checks your documents for hidden information, such as author names, editing details, and invisible characters, then saves a clean copy. Your original file is never changed.
 
-![DocOx logo](docox_logo.png)
+!<img width="256" height="256" alt="docox_logo" src="https://github.com/user-attachments/assets/dbb5befb-e727-4577-85ef-d63d006cc2e9" />
+
 
 ## Features
 
