@@ -101,6 +101,14 @@ Released under the [MIT License](LICENSE). Free to use, copy, modify, and share.
 
 DocOx is made to protect privacy, such as removing an old author name before sharing a file publicly or stripping hidden data from a template. It is not made to hide where a document came from when that matters. Follow the rules of your school, workplace, publisher, or client. If your institution requires disclosure of AI assistance, DocOx does not change that obligation. DocOx does not rewrite or disguise the content of your writing.
 
+## ⬇️ Download DocOx
+
+| Version | File | Link |
+|---|---|---|
+| v0.4.0-beta.3 | DocOx.exe | [**Download DocOx.exe**](https://github.com/Doc-Ox/DocOx/releases/download/v0.4.0-beta.3/DocOx.exe) |
+
+All versions are available on the [**Releases**](https://github.com/Doc-Ox/DocOx/releases) page.
+
 ---
 
 <div align="center">
